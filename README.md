@@ -7,7 +7,6 @@
 
 ## Демо
 Смотреть онлайн: https://olegusmanov848.github.io/todo-react/
-*(замените на свою ссылку после публикации)*
 
 ## Стек
 - React 18 (функциональные компоненты, хуки useState, useEffect, useRef)
